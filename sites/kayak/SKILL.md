@@ -14,7 +14,7 @@ allowed-tools: mcp__bowmark__get_library, mcp__bowmark__run, mcp__bowmark__wait_
 
 ```js
 const kayak = bowmark.providers.kayak;
-return await kayak.search({ from: "SFO", to: "JFK", depart: "2026-12-10", stops: "nonstop" });
+return await kayak.search({ from: "SFO", to: "JFK", depart: "2027-06-10", stops: "nonstop" });
 ```
 
 Public, no sign-in: search, getBookingOptions, searchHotels, searchCars.

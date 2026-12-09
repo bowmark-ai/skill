@@ -83,8 +83,8 @@ function withoutSecretTools(src) {
   let out = src;
   out = replaceOnce(
     out,
-    /\nSeven tools, and the order matters:\n/,
-    "\nFour tools, and the order matters:\n",
+    /\nEight tools, and the order matters:\n/,
+    "\nFive tools, and the order matters:\n",
   );
   out = replaceOnce(
     out,
