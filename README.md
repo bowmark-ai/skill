@@ -1,6 +1,6 @@
-# Bowmark skill: give your AI agent live web data from 750+ websites
+# Bowmark skill: give your AI agent live web data from 170,000+ websites
 
-Bowmark is an MCP server and agent skill that gives an LLM live, structured data from 750+
+Bowmark is an MCP server and agent skill that gives an LLM live, structured data from 170,000+
 websites. Ask for prices, listings, profiles or reviews by name (Amazon, LinkedIn, YouTube,
 Airbnb and more) and your agent gets typed results back, from functions tested on a schedule.
 Connect it at `https://api.bowmark.ai/mcp/r/pkg-skill`. Every account starts with a free $10.
@@ -70,6 +70,19 @@ Both are **generated** by [`build-openai.mjs`](./build-openai.mjs). Edit `bowmar
 pnpm -F @bowmark/skill sync:openai        # regenerate openai/bowmark/SKILL.md
 pnpm -F @bowmark/skill build:openai-zip    # rebuild openai/bowmark-openai-skill.zip (commit it)
 ```
+
+## Common jobs
+
+- [Call a website that has no public API](https://bowmark.ai/use-cases/websites-without-an-api)
+- [Turn websites into typed functions your agent can call](https://bowmark.ai/use-cases/websites-as-typed-functions)
+- [Let an agent log into websites on your behalf](https://bowmark.ai/use-cases/ai-agent-log-into-websites)
+- [Use websites without running a browser yourself](https://bowmark.ai/use-cases/ai-agent-use-websites-without-running-browser)
+- [Give an LLM live web data over MCP](https://bowmark.ai/use-cases/best-mcp-server-live-web-data)
+- [Search flights and hotels](https://bowmark.ai/use-cases/flights-and-hotels)
+- [Check prices and stock across shopping sites](https://bowmark.ai/use-cases/shopping-prices)
+- [Give a LangChain agent access to websites](https://bowmark.ai/use-cases/langchain-agent-website-access)
+- [Compare with Browserbase](https://bowmark.ai/use-cases/browserbase-alternatives-for-ai-agents)
+- [Compare with Firecrawl when the agent has to act on a page](https://bowmark.ai/use-cases/firecrawl-alternatives-for-actions)
 
 ## License
 
