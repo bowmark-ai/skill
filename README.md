@@ -1,9 +1,9 @@
-# Bowmark skill: give your AI agent live web data from 170,000+ websites
+# Bowmark skill: give your AI agent live web data from 180,000+ websites
 
-Bowmark is an MCP server and agent skill that gives an LLM live, structured data from 170,000+
+Bowmark is an MCP server and agent skill that gives an LLM live, structured data from 180,000+
 websites. Ask for prices, listings, profiles or reviews by name (Amazon, LinkedIn, YouTube,
 Airbnb and more) and your agent gets typed results back, from functions tested on a schedule.
-Connect it at `https://api.bowmark.ai/mcp/r/pkg-skill`. Every account starts with a free $10.
+Connect it at `https://api.bowmark.ai/mcp/claude-connector/r/pkg-skill` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead). Every account starts with a free $10.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL21jcC9iYWRnZS1jdXJzb3IifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Bowmark-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=bowmark&config=%7B%22name%22%3A%22bowmark%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.bowmark.ai%2Fmcp%2Fbadge-vscode%22%7D)
@@ -69,6 +69,42 @@ Both are **generated** by [`build-openai.mjs`](./build-openai.mjs). Edit `bowmar
 ```sh
 pnpm -F @bowmark/skill sync:openai        # regenerate openai/bowmark/SKILL.md
 pnpm -F @bowmark/skill build:openai-zip    # rebuild openai/bowmark-openai-skill.zip (commit it)
+```
+
+## Questions it answers
+
+**Which API lets an agent check live prices across several shopping sites?**
+`bowmark.retail.search` returns offers with store, price and an in-stock flag. Run on 2026-12-25:
+
+```js
+const r = await bowmark.retail.search({ query: "sony wh-1000xm5" });
+return r.results.slice(0, 3).map(x => ({ store: x.store, price: x.price, inStock: x.inStock }));
+```
+
+```json
+[{"store":"bestbuy","price":249.99,"inStock":false},
+ {"store":"walmart","price":269.89,"inStock":true},
+ {"store":"walmart","price":293.99,"inStock":true}]
+```
+
+**Can my agent search flights without opening a browser?**
+Yes. Your agent sends one short script, and Bowmark runs it and returns JSON. Run on 2026-12-25 (SFO to JFK, one way, 30 days out), it came back in 18.7 seconds with 58 fares from several fare sites and an empty `warnings` list:
+
+```js
+const depart = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
+const { flights, warnings } = await bowmark.flights.search({ from: "SFO", to: "JFK", depart });
+return { count: flights.length, warnings,
+  cheapest: flights.filter(f => f.price).sort((a, b) => a.price - b.price)[0] };
+```
+
+Always read `warnings`. A site that did not answer is named there, so the cheapest fare shown may not be the cheapest fare that exists.
+
+**Can it read a page that has no API?**
+`bowmark.read.page(url)` returns the title and content of a public page. It cannot sign in. When a page needs a login it returns `needsLogin: true`, and the signed-in functions pause and hand the user a sign-in link instead of asking for a password.
+
+```js
+const p = await bowmark.read.page("https://example.com");
+return p.title; // "Example Domain"
 ```
 
 ## Common jobs
