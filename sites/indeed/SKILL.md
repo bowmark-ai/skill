@@ -19,4 +19,4 @@ return await indeed.searchJobs({ query: "data engineer", location: "Austin, TX" 
 
 Public, no sign-in: searchJobs, getJobDetails, searchCompanies, getCompanyDetails, searchSalaries, getSalaryDetails.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

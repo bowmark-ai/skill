@@ -23,4 +23,4 @@ Public, no sign-in: findLocation, listStores, getStore, compareStores, getProduc
 
 Your own Instacart account (the run returns a sign-in link the first time): listOrders.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

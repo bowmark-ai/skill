@@ -22,4 +22,4 @@ Public, no sign-in: getPricing, getSystemStatus, joinMeeting, searchMarketplaceA
 
 Your own Zoom account (the run returns a sign-in link the first time): getMeeting, deleteMeeting, getMeetingParticipants, listWebinars, getWebinar, listRecordings, getRecording, downloadRecording, getProfile, updateProfile, updateProfilePicture.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

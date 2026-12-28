@@ -20,4 +20,4 @@ return await producthunt.listLaunches();
 
 Public, no sign-in: listLaunches.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

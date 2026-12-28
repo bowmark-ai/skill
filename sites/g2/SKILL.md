@@ -20,4 +20,4 @@ return await g2.search({ query: "notion" });
 
 Public, no sign-in: search, getProduct, listReviews.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -19,4 +19,4 @@ return await trustpilot.getCompany({ domain: "airbnb.com" });
 
 Public, no sign-in: getCompany.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

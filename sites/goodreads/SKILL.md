@@ -22,4 +22,4 @@ Public, no sign-in: searchBooks, getBook, getBookReviews, listGenreBooks, getLis
 
 Your own Goodreads account (the run returns a sign-in link the first time): rateBook, addToShelf, removeFromShelf, getOwnProfile, writeReview, followUser, getNewsFeed.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

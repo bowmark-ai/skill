@@ -23,4 +23,4 @@ Public, no sign-in: searchNews, searchWeb, searchVideos, searchPlaces, searchIma
 
 Your own DuckDuckGo account (the run returns a sign-in link the first time): getEmailProtectionAccount, createPrivateDuckAddress, setPrivateDuckAddressActive, changeForwardingAddress.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

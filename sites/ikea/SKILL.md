@@ -22,4 +22,4 @@ Public, no sign-in: searchProducts, suggestSearchTerms, getProduct, getProductRa
 
 Your own IKEA account (the run returns a sign-in link the first time): getProfile, listPurchases, getPurchase.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

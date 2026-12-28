@@ -21,4 +21,4 @@ return await google_news.searchNews("model context protocol when:7d");
 
 Public, no sign-in: searchNews, topStories, listTopicHeadlines, listPublisherHeadlines, listLocalHeadlines, listTopics, listStories, getFullCoverage, resolveArticleUrl.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

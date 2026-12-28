@@ -22,4 +22,4 @@ Public, no sign-in: search, getEventListings, getEvent, listCategories, findPerf
 
 Your own StubHub account (the run returns a sign-in link the first time): getCheckoutHandoff, createListing, listMyOrders, listFavorites.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

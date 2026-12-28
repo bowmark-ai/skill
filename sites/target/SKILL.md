@@ -21,4 +21,4 @@ Public, no sign-in: search, getProduct, checkStock, findStore, listCategories, l
 
 Your own Target account (the run returns a sign-in link the first time): listOrders, listWishlists, getCart, addToCart, removeFromCart, addToList, writeReview.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -12,6 +12,6 @@ A community skill pack for [Aeon](https://github.com/aeonfun/aeon). It lets an A
 bin/install-skill-pack bowmark-ai/skill --path aeon
 ```
 
-Then add `BOWMARK_API_KEY` as a repository secret. Get a key at https://www.bowmark.ai. It comes with a free $10 of use.
+Then add `BOWMARK_API_KEY` as a repository secret. Get a key at https://www.bowmark.ai. It comes with 300 free runs.
 
 Skills install disabled. Enable them in `aeon.yml`, and list the pages to watch in `memory/bowmark-watch.md` under `## Pages`, or pass them as the skill's `var`.

@@ -22,4 +22,4 @@ return await archive_org.searchItems("grateful dead 1977");
 
 Public, no sign-in: getSnapshot, searchItems, getItem, downloadFile, checkLendingAvailability.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

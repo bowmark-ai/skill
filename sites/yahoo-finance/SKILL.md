@@ -22,4 +22,4 @@ Public, no sign-in: searchSymbols, getQuote, getTrendingTickers, getMarketSummar
 
 Your own Yahoo Finance account (the run returns a sign-in link the first time): listWatchlists, addToWatchlist.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

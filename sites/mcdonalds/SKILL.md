@@ -20,4 +20,4 @@ return await mcdonalds.findStores({ zip: "60601" });
 
 Public, no sign-in: getMenu, getMenuItem, findStores.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

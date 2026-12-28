@@ -20,4 +20,4 @@ return await newegg.search("RTX 4070 Super");
 
 Public, no sign-in: search, getProduct, checkStock.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

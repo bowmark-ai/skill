@@ -19,4 +19,4 @@ return await marriott.findHotels({ place: "Maryland", query: "Baltimore" });
 
 Public, no sign-in: findHotels.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

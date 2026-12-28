@@ -21,4 +21,4 @@ Public, no sign-in: getProfile, getVideo, getTranscript, listCaptionTracks, list
 
 Your own TikTok account (the run returns a sign-in link the first time): listForYouFeed, listFollowingFeed, getOwnProfile, editProfile, likeVideo, unlikeVideo, postComment, deleteComment, followUser, unfollowUser, bookmarkVideo, deleteVideo, listNotifications.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

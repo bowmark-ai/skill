@@ -21,4 +21,4 @@ Public, no sign-in: search, listDepartments, browseCategory, browseBrand, listDe
 
 Your own Walmart account (the run returns a sign-in link the first time): getAccountProfile, listOrders, getOrder, listPurchasedItems, listLists, getList, createList, addToList, removeFromList, getCart, addToCart, updateCartItem, removeFromCart, setPreferredStore, getPickupDeliverySlots, updateProfile, listAddresses.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

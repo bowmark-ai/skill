@@ -22,4 +22,4 @@ Public, no sign-in: searchEvents, findPerformers, findVenues, getEvent, getPerfo
 
 Your own SeatGeek account (the run returns a sign-in link the first time): listTrackedEvents, trackEvent, untrackEvent, listFollowedPerformers, followPerformer, unfollowPerformer, listMyOrders, getOrder.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

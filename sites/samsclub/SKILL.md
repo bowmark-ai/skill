@@ -20,4 +20,4 @@ return await samsclub.search("paper towels");
 
 Public, no sign-in: search, getInstantSavings, browseCategory, getFuelPrices, getProduct, checkStock, findClubs, getMembershipPlans.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

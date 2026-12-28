@@ -22,4 +22,4 @@ Public, no sign-in: getProfile, getPosts, getPost, getFeed.
 
 Your own Instagram account (the run returns a sign-in link the first time): searchAccounts, getHomeFeed, getSavedPosts, getDirectMessages, getThreadMessages, getStories, getNotifications, sendDirectMessage, followUser, unfollowUser, likePost, unlikePost, commentOnPost, savePost, unsavePost, blockUser, unblockUser, muteUser, unmuteUser, updateProfile.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -22,4 +22,4 @@ Public, no sign-in: searchGames, getGameDetails, listFeaturedGames, listGamesByC
 
 Your own Steam account (the run returns a sign-in link the first time): addToWishlist, removeFromWishlist, getWishlist, getLibrary, editProfile, viewFriends, addFriend, removeFriend.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

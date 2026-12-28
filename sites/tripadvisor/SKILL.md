@@ -19,4 +19,4 @@ return await tripadvisor.search({ query: "Lisbon" });
 
 Public, no sign-in: search, searchHotels, getHotel, getHotelPrices, getRestaurant, searchRestaurants, getAttraction, searchAttractions, getReviews, getDestination, getReview, getQuestions, getPhotos, getNearby.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

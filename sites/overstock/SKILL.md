@@ -20,4 +20,4 @@ return await overstock.search({ query: "area rug", limit: 3 });
 
 Public, no sign-in: search.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

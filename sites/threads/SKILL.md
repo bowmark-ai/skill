@@ -22,4 +22,4 @@ Public, no sign-in: searchAccounts, getProfile, getProfilePosts, getProfileRepli
 
 Your own Threads account (the run returns a sign-in link the first time): getMe, getHomeFeed, getSavedPosts, getActivity.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

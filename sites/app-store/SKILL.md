@@ -21,4 +21,4 @@ return await app_store.getApp({ app: 310633997 });
 
 Public, no sign-in: searchApps, getApp, getApps, getAppDetails, listSimilarApps, listDeveloperApps, listCategories, listTopCharts, getStory, listReviews, listTodayStories.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

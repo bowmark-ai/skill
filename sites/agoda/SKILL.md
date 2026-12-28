@@ -20,4 +20,4 @@ return await agoda.findDestinations({ query: "Bangkok" });
 
 Public, no sign-in: findDestinations, searchHotels.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

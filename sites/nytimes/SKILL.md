@@ -22,4 +22,4 @@ Public, no sign-in: listSections, listArticles, getSection, getArticle, searchAr
 
 Your own New York Times account (the run returns a sign-in link the first time): listSavedArticles, saveArticle, unsaveArticle.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

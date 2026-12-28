@@ -20,4 +20,4 @@ return await kohls.search({ query: "bath towels", limit: 3 });
 
 Public, no sign-in: search.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

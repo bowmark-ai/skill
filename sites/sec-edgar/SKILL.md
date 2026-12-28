@@ -20,4 +20,4 @@ return await sec_edgar.listFilings({ company: "AAPL", forms: ["10-K"] });
 
 Public, no sign-in: findCompany, companyFacts, listFilings.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

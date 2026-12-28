@@ -21,4 +21,4 @@ Public, no sign-in: searchJobs, listCompanyJobs, getCompany, listCompanyPosts, l
 
 Your own LinkedIn account (the run returns a sign-in link the first time): getMyProfile, listConnections, getProfileDetails, getProfileSkills, searchMembers, searchCompanies, listCompanyEmployees, searchPosts, getHomeFeed, listConversations, getConversation, listInvitations, listSentInvitations, getProfileViews, listNotifications, listSuggestedConnections, listFollowing, listSavedJobs, listAppliedJobs, listSavedPosts, searchGroups, getGroup, listMyGroups, searchSchools, searchEvents, getEvent, createPost, deletePost, commentOnPost, deleteComment, reactToPost, repostPost, savePost, saveJob, followCompany, followMember, sendConnectionRequest, withdrawInvitation, acceptInvitation, ignoreInvitation, removeConnection, sendMessage, joinGroup, leaveGroup, updateProfile, setProfilePhoto, applyToJob, attendEvent, createGroupPost, subscribeToNewsletter, addProfileSkill, replyToComment.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

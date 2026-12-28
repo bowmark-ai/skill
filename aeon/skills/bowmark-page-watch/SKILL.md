@@ -62,7 +62,7 @@ If any page changed, send one `./notify` message listing only the changed pages.
 
 ## Error handling
 
-- `401`: `BOWMARK_API_KEY` is missing or wrong. Get a key at https://www.bowmark.ai (it comes with a free $10 of use).
+- `401`: `BOWMARK_API_KEY` is missing or wrong. Get a key at https://www.bowmark.ai (it comes with 300 free runs).
 - Any other non-200: log the status and stop without touching snapshots.
 
 ## Constraints

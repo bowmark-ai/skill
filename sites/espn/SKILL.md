@@ -21,4 +21,4 @@ Public, no sign-in: listLeagues, scoreboard, getGame, standings, injuries, listT
 
 Your own ESPN account (the run returns a sign-in link the first time): listMyFantasyTeams.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -21,4 +21,4 @@ Public, no sign-in: search, getPost, getSubredditPosts, getSubreddit, searchSubr
 
 Your own Reddit account (the run returns a sign-in link the first time): getMyAccount, getHomeFeed, listMySubscriptions, listSaved, listInbox, listPostFlairs, joinSubreddit, leaveSubreddit, savePostOrComment, unsavePostOrComment, hidePost, vote, followUser, blockUser, createSubreddit, submitPost, postComment, replyToComment, editPostOrComment, deletePostOrComment, reportPostOrComment, sendDirectMessage, updateProfile, setProfilePicture.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

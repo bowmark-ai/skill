@@ -23,4 +23,4 @@ Public, no sign-in: search, checkAvailability.
 
 For a diner with a Resy account (Resy texts them a code to confirm): startBooking, confirmBooking, cancelBooking, startSignIn, confirmSignIn, listBookings.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

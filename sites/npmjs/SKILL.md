@@ -21,4 +21,4 @@ return await npmjs.getDownloads("react");
 
 Public, no sign-in: getDownloads, search.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -20,4 +20,4 @@ return await ycombinator.search("how to apply");
 
 Public, no sign-in: getArticle, getBlogPost, search.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

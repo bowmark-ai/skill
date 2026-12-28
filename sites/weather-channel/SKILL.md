@@ -20,4 +20,4 @@ return await weather_channel.searchLocations("Boston, MA");
 
 Public, no sign-in: searchLocations, searchNews, getCMSContent, getLocation, getCurrentConditions, getDailyForecast, getHourlyForecast, listAlerts, getAlertDetails, getObservations, getFifteenMinuteForecast, getAirQuality, getHourlyAirQuality, getAlmanac, getHistoricalHourly, getHistoricalDaily, getHistoricalDailySummary, getPollenForecast, getCurrentTropicalPosition, getTropicalCone.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

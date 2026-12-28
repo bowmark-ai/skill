@@ -22,4 +22,4 @@ Public, no sign-in: autocompleteDestination, search, getProperty, listAvailabili
 
 Your own Booking.com account (the run returns a sign-in link the first time): listBookings, getBooking, listWishlist, getAccountProfile.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

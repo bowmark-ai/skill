@@ -23,4 +23,4 @@ Public, no sign-in: resolveHandle, searchUsers, getProfile, getUserPosts, getPos
 
 Your own Bluesky account (the run returns a sign-in link the first time): getMe, getTimeline, getMyLikes, listMutedUsers, listBlockedUsers, listBookmarks, listNotifications, listConversations, getConversation, getKnownFollowers.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -19,4 +19,4 @@ return await rottentomatoes.getTitle("/m/inception");
 
 Public, no sign-in: search, getTitle.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -21,4 +21,4 @@ Public, no sign-in: searchCreators, getCreator, listCreatorTiers, listCreatorPos
 
 Your own Patreon account (the run returns a sign-in link the first time): listMemberOnlyPosts, listPledges, getCurrentUserFeed, likePost, commentOnPost, followCreator.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -21,4 +21,4 @@ return await crunchbase.getOrganization("anthropic");
 
 Public, no sign-in: recentFundingRounds, searchNews, getOrganization, getFundingRounds, searchOrganizations.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

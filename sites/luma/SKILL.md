@@ -21,4 +21,4 @@ return await luma.discoverEvents({ place: "sf", category: "ai" });
 
 Public, no sign-in: getEvent, discoverEvents, listCalendarEvents, listPlaces, listCategories.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

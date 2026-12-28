@@ -20,4 +20,4 @@ return await stackoverflow.searchQuestions("model context protocol");
 
 Public, no sign-in: searchQuestions, getQuestion.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

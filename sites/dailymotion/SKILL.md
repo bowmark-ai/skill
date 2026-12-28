@@ -21,4 +21,4 @@ Public, no sign-in: searchVideos, getVideo, searchChannels, getChannel, listChan
 
 Your own Dailymotion account (the run returns a sign-in link the first time): getMyProfile, likeVideo, followChannel, listMyLikedVideos, listFollowedChannels, addToWatchLater, listWatchLater, listWatchHistory.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -21,4 +21,4 @@ return await google_play.getApp({ app: "com.whatsapp" });
 
 Public, no sign-in: getApp, listReviews.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

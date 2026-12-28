@@ -22,4 +22,4 @@ Public, no sign-in: searchDeviations, getDeviation, getUserProfile, getUserGalle
 
 Your own DeviantArt account (the run returns a sign-in link the first time): favouriteDeviation, unfavouriteDeviation, postComment, watchUser, unwatchUser, getWatchFeed, sendNote.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

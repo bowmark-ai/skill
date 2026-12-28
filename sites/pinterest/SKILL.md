@@ -22,4 +22,4 @@ Public, no sign-in: searchPins, searchBoards, searchUsers, searchVideos, getPin,
 
 Your own Pinterest account (the run returns a sign-in link the first time): getCurrentUser, getHomeFeed, searchMyPins, listUserFollowing, listConversations.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

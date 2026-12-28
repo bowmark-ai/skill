@@ -21,4 +21,4 @@ return await soundcloud.search("aphex twin", 3);
 
 Public, no sign-in: search, getTrack, getPlaylist.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

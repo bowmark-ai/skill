@@ -20,4 +20,4 @@ return await pizzahut.findStores("90210", { limit: 3 });
 
 Public, no sign-in: findStores, getMenu, getMenuItem, priceOrder.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

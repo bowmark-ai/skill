@@ -21,4 +21,4 @@ return await cars.search({ zipCode: "94105", make: "toyota", model: "rav4", stoc
 
 Public, no sign-in: search, getListing, getModelResearch.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

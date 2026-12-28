@@ -22,4 +22,4 @@ Public, no sign-in: getVideo, getChannelInfo, getStream, listLiveStreams, search
 
 Your own Twitch account (the run returns a sign-in link the first time): createHighlight, getChannel, setChannel, listFollowedChannels, getFollowStatus, sendChatMessage, listWatchLater, listWatchHistory, listSubscriptions, getSubscriptionStatus, followChannel, unfollowChannel.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

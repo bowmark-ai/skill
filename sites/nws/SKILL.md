@@ -20,4 +20,4 @@ return await nws.getForecast({ place: "Boston, MA" });
 
 Public, no sign-in: searchLocation, getPoint, getForecast, getHourlyForecast, getActiveAlerts, getCurrentConditions, getForecastDiscussion, getAlert, findStations, getObservationHistory, getGridpointData, findZones, getZoneForecast, listAlertTypes, searchAlerts, getAlertCounts, getOffice, getMarineForecast, getTextProduct, getWeatherStories, listTextProducts, findRadarStations.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

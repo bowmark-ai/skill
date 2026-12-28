@@ -32,4 +32,4 @@ listChannelPosts, searchWithinChannel, getPlaylist, listPlaylistVideos, listHash
 Your own account (sign-in): `bowmark.video_library` homeFeed, watchLater, liked, history,
 createPlaylist, addToPlaylist, removeFromPlaylist.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

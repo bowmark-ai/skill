@@ -21,4 +21,4 @@ Public, no sign-in: userTimeline, profile, post, getPostReplies.
 
 Your own X account (the run returns a sign-in link the first time): search, listHomeFeed, listBookmarks, listNotifications, sendDirectMessage, listFollowers, listFollowing, listConversations, getConversation, createPost, replyToPost, likePost, repost, bookmarkPost, followUser.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

@@ -20,4 +20,4 @@ return await usps.getRate({ fromZip: "10001", toZip: "94105", weightOz: 16 });
 
 Public, no sign-in: getRate, trackPackage.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

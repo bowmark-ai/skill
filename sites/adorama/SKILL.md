@@ -21,4 +21,4 @@ return await adorama.search({ query: "sony a7 iv" });
 
 Public, no sign-in: search, listCategories.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

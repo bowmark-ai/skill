@@ -19,4 +19,4 @@ return await gap.searchProducts({ query: "denim jacket", limit: 5 });
 
 Public, no sign-in: searchProducts, getProduct.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

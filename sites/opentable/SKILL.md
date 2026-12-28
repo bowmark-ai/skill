@@ -23,4 +23,4 @@ Public, no sign-in: search, checkAvailability, startBooking, confirmBooking, can
 
 Your own OpenTable account (the run returns a sign-in link the first time): listMyReservations.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

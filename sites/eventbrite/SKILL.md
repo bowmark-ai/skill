@@ -21,4 +21,4 @@ Public, no sign-in: searchEvents, getEvent, getVenue, getOrganizer, listTicketCl
 
 Your own Eventbrite account (the run returns a sign-in link the first time): getSavedEvents, saveEvent, unsaveEvent, followOrganizer, getOrderHistory, getOwnProfile, registerForEvent.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

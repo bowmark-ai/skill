@@ -21,4 +21,4 @@ Public, no sign-in: getPersonProfile, getPageInfo, getBusinessDetails, getPagePo
 
 Your own Facebook account (the run returns a sign-in link the first time): searchPeople, listFriends, listConversations, getConversation, sendMessage, getGroupInfo, getGroupPosts, postToTimeline, commentOnPost, reactToPost, getPhotoAlbum, likePhoto, savePost, replyToComment, sharePost, followPage, joinGroup, searchPages, searchGroups, postToPage, postToGroup, listEvents, getMarketplaceListings, listNotifications, getPrivacySettings, updatePrivacySettings, updateProfile.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

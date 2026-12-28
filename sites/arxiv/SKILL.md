@@ -20,4 +20,4 @@ return await arxiv.search("ti:transformer AND cat:cs.CL", { sort: "submitted", l
 
 Public, no sign-in: search, getPaper.
 
-Install: see github.com/bowmark-ai/plugin. A key starts with a free $10.
+Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.
