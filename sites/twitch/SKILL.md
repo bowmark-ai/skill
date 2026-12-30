@@ -20,6 +20,6 @@ return await twitch.getChannelInfo({ login: "twitchdev" });
 
 Public, no sign-in: getVideo, getChannelInfo, getStream, listLiveStreams, searchChannels, searchVideos, listCategories, listChannelVods, listChannelClips, getClip, getChannelSchedule.
 
-Your own Twitch account (the run returns a sign-in link the first time): createHighlight, getChannel, setChannel, listFollowedChannels, getFollowStatus, sendChatMessage, listWatchLater, listWatchHistory, listSubscriptions, getSubscriptionStatus, followChannel, unfollowChannel.
+Your own Twitch account (the run returns a sign-in link the first time): createHighlight, getChannel, setChannel, listFollowedChannels, getFollowStatus, sendChatMessage, listWatchHistory, listSubscriptions, getSubscriptionStatus, followChannel, unfollowChannel.
 
 Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.

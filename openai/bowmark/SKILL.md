@@ -31,7 +31,7 @@ Ask `get_usage` (`get_usage({ month? })`) for what the account has spent — `mo
 current month — and it returns `totalUsd`, itemized `lines` (sku, quantity, unit, usd) and
 `unitemizedUsd`. Use it when the user asks what Bowmark is costing them; it never changes anything.
 
-If the user has custom site builds (invite-only) and asks to add a site Bowmark does not cover, or to recheck one, the
+If the user asks to add a site Bowmark does not cover, or to recheck a custom site they have, the
 operations are over HTTP at `https://api.bowmark.ai/v1/builds` with their Bowmark API key: `POST` orders a build (`url`,
 `functions` [{ name, description }] and/or `discover: true`), `GET` lists them, and every build's `next` says what to do
 now. The full steps are one copy away: the "Copy prompt" box on https://bowmark.ai/dashboard/builds/new.

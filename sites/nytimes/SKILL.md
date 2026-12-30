@@ -20,6 +20,6 @@ return await nytimes.searchArticles("artificial intelligence", 5);
 
 Public, no sign-in: listSections, listArticles, getSection, getArticle, searchArticles, getArticleComments, listTrending, getTrending, searchWriters, getWriter, listWriterArticles, listTopics, getTopicArticles, getLiveBlog, listNewsletters, getNewsletter, listPodcasts, getPodcast, listEpisodes, getWordle, getConnections, getSpellingBee, listRSSFeeds.
 
-Your own New York Times account (the run returns a sign-in link the first time): listSavedArticles, saveArticle, unsaveArticle.
+Your own New York Times account (the run returns a sign-in link the first time): saveArticle, unsaveArticle.
 
 Install: see github.com/bowmark-ai/plugin. A key starts with 300 free runs.
