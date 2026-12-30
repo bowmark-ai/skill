@@ -42,6 +42,8 @@ claude plugin marketplace add bowmark-ai/plugin && claude plugin install bowmark
 codex plugin marketplace add bowmark-ai/plugin   # then `codex /plugins` to install
 ```
 
+On Claude Code, finish the sign-in afterwards: type `/mcp`, pick the Bowmark server and choose **Authenticate**.
+
 ## Tools
 
 <!-- Several MCP directories auto-extract a server's tool list from exactly this
