@@ -134,7 +134,7 @@ What to do, in order:
 
 1. Give the user the `url` and name the sites it covers. One link covers every site the script needs.
 2. **Wait for it, in the same turn.** Call `wait_for_sign_in` with `meta.handoff.ref` (over plain HTTP, `GET /v1/sign-ins/<ref>?waitMs=45000` with the same API key). It answers the moment they finish, so you never have to ask whether they're done. `pending` means call it again; `cancelled` means they pressed Cancel, so tell them; `expired` means the link ran out, so re-send the script for a fresh one. Don't retry the script and don't try a different site while it is `pending`.
-3. When it says `done` (or they tell you they're done), send **the same script again, unchanged**.
+3. When it says `done` (or they tell you they're done), send **the same script again, unchanged**. If the paused run's `error` says a call already ran, take that call out first.
 
 What never to do: ask the user for a password, offer to sign in on their behalf, or route around the login by scraping something else. The link opens a browser they drive themselves; Bowmark stores the resulting session, never their credentials.
 
